@@ -1,0 +1,23 @@
+.expense-item{
+    align-items: center;
+    background-color: #fafafa;
+    display: flex;
+    justify-content: space-between;
+}
+
+.expense-date{
+    font-weight: 500;
+    color: rgb(245, 245, 245);
+}
+
+.expense-desc{
+    gap: 1rem;
+    color: rgb(242, 239, 240);
+}
+
+.expense-price{
+    font-size: 1rem;
+    font-weight: bold;
+    color: rgb(11, 228, 33);
+    
+}
